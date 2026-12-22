@@ -4,7 +4,7 @@ version = "0.0.0"
 description = "TuyaOpen SDK Python tooling dependencies"
 requires-python = ">=3.12,<3.13"
 dependencies = [
-    "certifi==2025.4.26",
+    "certifi==2026.10.18",
     "charset-normalizer==3.4.2",
     "click==8.1.8",
     "click-pwsh>=0.9.5,<0.10; sys_platform == 'win32'",
